@@ -1,3 +1,5 @@
+<p align="center"><img src="./assets/jct-banner.svg" alt="JCT — Creative Technology" width="100%"></p>
+
 # João Carlos Teixeira
 
 **AI Systems · Creative Technology · Broadcast Engineering**
@@ -8,11 +10,11 @@ Desenvolvo soluções de software e inteligência aplicada para ambientes criati
 
 ## Tecnologias
 
-Python · C++ · JavaScript · Metal · CUDA · SQLite
+`Python` · `C++` · `JavaScript` · `Metal` · `CUDA` · `SQLite`
 
 ## Projetos em destaque
 
-- **PULSE** — Inteligência criativa para produção audiovisual.
-- **Broadcast Director** — Automação de transmissões ao vivo.
-- **Motion Control** — Controle de motion graphics.
-- **JCT Command Center** — Governança de software.
+| | |
+| --- | --- |
+| <img src="./assets/project-1.svg" alt="PULSE" width="100%"> | <img src="./assets/project-2.svg" alt="Broadcast Director" width="100%"> |
+| <img src="./assets/project-3.svg" alt="Motion Control" width="100%"> | <img src="./assets/project-4.svg" alt="JCT Command Center" width="100%"> |

@@ -6,13 +6,15 @@
 
 Orlando, FL
 
+I develop software and applied intelligence for creative workflows, audiovisual production, and live broadcasting.
+
 Desenvolvo soluções de software e inteligência aplicada para ambientes criativos, audiovisuais e de transmissão ao vivo.
 
-## Tecnologias
+## Tecnologias · Technologies
 
 `Python` · `C++` · `JavaScript` · `Metal` · `CUDA` · `SQLite`
 
-## Projetos em destaque
+## Projetos em destaque · Featured projects
 
 | | |
 | --- | --- |

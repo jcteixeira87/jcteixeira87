@@ -10,6 +10,14 @@ I develop software and applied intelligence for creative workflows, audiovisual 
 
 Desenvolvo soluções de software e inteligência aplicada para ambientes criativos, audiovisuais e de transmissão ao vivo.
 
+## JCT Master Studio · Projeto em destaque · Featured project
+
+**[Abrir o JCT Master Studio →](https://jct-master-studio.vercel.app)**
+
+Professional photography-planning web app (v1.3.0) — trilingual, offline, with 550 poses, 80 lighting schemes and local face references.
+
+Aplicativo web de planejamento fotográfico profissional (v1.3.0) — trilíngue, offline, com 550 poses, 80 esquemas de luz e referências faciais locais.
+
 ## Tecnologias · Technologies
 
 `Python` · `C++` · `JavaScript` · `Metal` · `CUDA` · `SQLite`

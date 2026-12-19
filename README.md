@@ -28,3 +28,7 @@ Aplicativo web de planejamento fotográfico profissional (v1.3.0) — trilíngue
 | --- | --- |
 | <img src="./assets/project-1.svg" alt="PULSE" width="100%"> | <img src="./assets/project-2.svg" alt="Broadcast Director" width="100%"> |
 | <img src="./assets/project-3.svg" alt="Motion Control" width="100%"> | <img src="./assets/project-4.svg" alt="JCT Command Center" width="100%"> |
+
+## Contato · Contact
+
+[LinkedIn](https://www.linkedin.com/in/joaocarlos-teixeira) · [Instagram](https://www.instagram.com/jcteixeira1987)

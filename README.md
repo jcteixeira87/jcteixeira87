@@ -22,13 +22,15 @@ Aplicativo web de planejamento fotográfico profissional (v1.3.0) — trilíngue
 
 `Python` · `C++` · `JavaScript` · `Metal` · `CUDA` · `SQLite`
 
-## Projetos em destaque · Featured projects
+## Projetos · Projects
 
-| | |
-| --- | --- |
-| <img src="./assets/project-1.svg" alt="PULSE" width="100%"> | <img src="./assets/project-2.svg" alt="Broadcast Director" width="100%"> |
-| <img src="./assets/project-3.svg" alt="Motion Control" width="100%"> | <img src="./assets/project-4.svg" alt="JCT Command Center" width="100%"> |
+| | | |
+| --- | --- | --- |
+| <a href="https://jct-master-studio.vercel.app"><img src="./assets/project-1.svg" alt="JCT Master Studio" width="100%"></a> | <a href="https://github.com/jcteixeira87/jct-ai-autotracker"><img src="./assets/project-2.svg" alt="JCT AI AutoTracker" width="100%"></a> | <a href="https://github.com/jcteixeira87/automix-igrejas"><img src="./assets/project-3.svg" alt="AutoMix" width="100%"></a> |
+| <a href="https://github.com/jcteixeira87/app-video-proprietario"><img src="./assets/project-4.svg" alt="App de Vídeo" width="100%"></a> | <a href="https://github.com/jcteixeira87/pulse-lab-intelligence"><img src="./assets/project-5.svg" alt="PULSE Motion Control" width="100%"></a> | <a href="https://github.com/jcteixeira87/JCT-AI-LIFE"><img src="./assets/project-6.svg" alt="JCT-AI-LIFE" width="100%"></a> |
+
+**Building now · Construindo agora:** JCT AI AutoTracker (camera tracking for live church services) and AutoMix (remote auto-mixing for church sound).
 
 ## Contato · Contact
 
-[LinkedIn](https://www.linkedin.com/in/joaocarlos-teixeira) · [Instagram](https://www.instagram.com/jcteixeira1987)
+[LinkedIn](https://www.linkedin.com/in/joaocarlos-teixeira) · [Instagram](https://www.instagram.com/jcteixeira1987) · [Hugging Face](https://huggingface.co/jcteixeira87)
